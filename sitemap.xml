@@ -2,26 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://docs.dotkernel.org/dot-flashmessenger/</loc>
-         <lastmod>2025-11-17</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://docs.dotkernel.org/dot-flashmessenger/v3/configuration/</loc>
-         <lastmod>2025-11-17</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://docs.dotkernel.org/dot-flashmessenger/v3/installation/</loc>
-         <lastmod>2025-11-17</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://docs.dotkernel.org/dot-flashmessenger/v3/overview/</loc>
-         <lastmod>2025-11-17</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://docs.dotkernel.org/dot-flashmessenger/v3/renderer/</loc>
-         <lastmod>2025-11-17</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://docs.dotkernel.org/dot-flashmessenger/v3/usage/</loc>
-         <lastmod>2025-11-17</lastmod>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.dotkernel.org/dot-flashmessenger/v4/configuration/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.dotkernel.org/dot-flashmessenger/v4/installation/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.dotkernel.org/dot-flashmessenger/v4/overview/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.dotkernel.org/dot-flashmessenger/v4/renderer/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.dotkernel.org/dot-flashmessenger/v4/upgrading/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.dotkernel.org/dot-flashmessenger/v4/usage/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
 </urlset>
